@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TalentLens - AI Assessment Tool</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>TalentLens</h1>
+      <p class="subtitle">Agentic AI assessment tool with 20 role-based MCQs.</p>
+
+      <section id="setupCard" class="card">
+        <h2>Start Assessment</h2>
+        <label>
+          Job Title
+          <input id="jobTitle" type="text" placeholder="e.g. Data Scientist" />
+        </label>
+        <label>
+          Experience Level
+          <select id="experienceLevel">
+            <option value="">Select level</option>
+            <option value="Fresher">Fresher</option>
+            <option value="Junior">Junior</option>
+            <option value="Mid">Mid</option>
+            <option value="Senior">Senior</option>
+            <option value="Lead">Lead</option>
+          </select>
+        </label>
+        <button id="startBtn">Generate 20 Questions</button>
+        <p id="statusText" class="status"></p>
+      </section>
+
+      <section id="quizCard" class="card hidden">
+        <div class="row">
+          <h2 id="questionTitle">Question</h2>
+          <span id="progressText" class="pill"></span>
+        </div>
+        <p id="questionPrompt"></p>
+        <div id="optionsContainer" class="options"></div>
+        <div class="actions">
+          <button id="saveNextBtn">Save & Next</button>
+          <button id="submitBtn">Submit Quiz</button>
+        </div>
+      </section>
+
+      <section id="resultCard" class="card hidden">
+        <h2>Results</h2>
+        <p id="scoreText"></p>
+        <div id="reviewContainer"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
